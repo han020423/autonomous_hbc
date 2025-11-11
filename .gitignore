@@ -1,0 +1,11 @@
+# 빌드 및 실행 관련 폴더
+/build/
+/install/
+/log/
+
+# 파이썬 캐시 파일
+__pycache__/
+*.pyc
+
+# 다운로드한 외부 패키지 (직접 수정한 게 아니면 제외)
+src/rplidar_ros/
